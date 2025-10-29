@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: arial, sans-serif;
+        background-color: rgb(255, 255, 255);
+    }
+    header {
+        background-color: rgb(18, 152, 0);
+        color: rgb(255, 255, 255);
+        padding: 10px 0;
+        text-align: center;
+    }
+    nav {
+        background-color: rgb(0, 0, 0);
+        overflow: hidden;
+    }
+    nav a {
+        float: left;
+        display: block;
+        color: rgb(255, 255, 255);
+        text-align: center;
+        padding: 14px 20px;
+        text-decoration: none;
+    }
+    nav a:hover {
+        background-color: rgb(255, 255, 255);
+        color: black;
+    }
+    .container {
+        display: flex;
+        margin: 20px;
+        background-color: rgb(187, 186, 183);
+    }
+    .content {
+        flex: 3;
+        padding: 20px;
+        background-color: rgb(255, 255, 255);
+        margin-right: 20px;
+    }
+    .sidebar {
+        flex: 1;
+        padding: 20px;
+        background-color: rgb(187, 186, 183);
+        
+    }
+    .sidebar {
+        position: relative;
+        left:  0px;
+        transition: left 1s ease-in-out;
+    }
+    .sidebar :hover {
+        left: 50px;
+    }
+    
+    footer {
+        background-color: rgb(18, 152, 0);
+        color: rgb(255, 255, 255);
+        text-align: center;
+        padding: 10px;
+        margin-top: 20px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+        
+    }
+    table, th, td {
+        border: 1px solid black;
+        
+    }
+    th, td {
+        padding: 8px;
+        text-align: left;
+        
+    }
+    th {
+        background-color: rgb(183, 185, 186);
+    }
+    form {
+        margin-top: 20px;
+    }
+    form label {
+        display: block;
+        margin: 8px 0 3px;
+    }
+    form input, form select {
+        width: 100%;
+        padding: 6px;
+        margin-bottom: 10px;
+    }
+    form button {
+        background-color: green;
+        color: white;
+        padding: 8px 15px;
+        border: none;
+        cursor: pointer;
+    }
+    form button:hover {
+        background-color: darkgreen;
+    }
+</style>
+
+</head>
+<body>
+    <header>
+        <h1>KELAS WEB DESIGN PROJECT UJIAN MID SEMESTER</h1>
+        <p>Memuat gabungan antara HTML dan CSS</p>
+    </header>
+
+<nav>
+    <ul>
+        <a href="#">Home</a>
+        <a href="#">Tentang</a>
+        <a href="#">Kontak</a>
+    </ul>
+</nav>
+
+<div class="container">
+    <div class="content">
+        <h2>Konten Utama</h2>
+        <p>Selamat datang di website untuk belajar Web Design dimana gabungan antara HTML dan CSS</p>
+        <br>
+
+        
+        <h3>Tabel Data</h3>
+        <table>
+            <tr>
+                <th>No</th>
+                <th>Nama</th>
+                <th>Kota</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Andi</td>
+                <td>Jakarta</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Budi</td>
+                <td>Bandung</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Wilsen</td>
+                <td>Manado</td>
+            </tr>
+        </table>
+<br>
+        
+        <h3>Formulir</h3>
+        <fieldset>
+            <legend><b>Formulir Pendaftaran</b></legend>
+            <label>Nama Lengkap : <br></br><input type="text"></label><br></br>
+            <label>Email : <br></br><input type="text"></label><br></br>
+        
+
+            <label for="kota">Pilih Kota:<br></br></label>
+            <select id="kota" name="kota">
+                <option value="jakarta">Jakarta</option>
+                <option value="bandung">Bandung</option>
+                <option value="manado">Manado</option>
+            </select>
+<br>
+            <label>
+                <input type="checkbox" onclick="peringatan()" required>
+                Saya setuju dengan syarat & ketentuan
+
+                <script>
+                    function peringatan() {
+                        alert("Anda telah setuju dengan syarat dan ketentuan kami").innerHTML = "selamat datang di javaScript"
+                    }
+                </script>
+            </label>
+
+            <br><br>
+            <div class="button">
+                <button onclick="tampilkanalert()">kirim</button>
+                <script>
+                    function tampilkanalert() {
+                        let jawaban = confirm("apakah anda yakin ingin kirim?")
+                        if (jawaban === true ) {
+                            alert("anda menekan oke").textContent = "anda menekan ok"
+                        }
+                        else {
+                            alert("anda menekan batal").textContent = "anda menekan cancel"
+                        }
+                    }
+                </script>
+            </div>
+        </fieldset>
+        </form>
+    </div>
+
+    
+    <div class="sidebar">
+        <h3>Tentang Website</h3>
+        <p>Website ini adalah contoh latihan HTML + CSS sederhana.</p>
+        <br>
+        <p><b>Menu Sidebar</b></p>
+        <ul>
+            <li><a href="ujianmid.html">Beranda</a></li>
+            <li><a href="ujianmid.html">Tentang</a></li>
+            <li><a href="ujianmid.html">Kontak</a></li>
+            <li><a href="ujianmid.html">Formulir</a></li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2025 Website Latihan</p>
+</footer>
+</body>
+</html>

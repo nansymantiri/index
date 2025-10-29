@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pengenalan javascript</title>
+</head>
+<body>
+    <h1 id="judul"> Hello my world!</h1>
+    <button onclick="(tampilkanalert)">klik saya</button>
+
+    <script>
+        function tampilkanalert() {
+            let jawaban = confirm(apakah anda yakin ingin keluar?)
+            if (jawaban === true ) {
+                document.getElementById("hasil").textContent = "anda menekan ok"
+            }
+            else (jawaban === false ) {
+                document.getElementById("hasil").textContent = "anda menekan cancel"
+            }
+        }
+    </script>
+</body>
+</html>
